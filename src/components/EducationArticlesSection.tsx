@@ -3,6 +3,7 @@ import { ISLAMICITY_ARTICLES, ArticleItem } from '../data/articles';
 import { MafahimIslamModule } from './MafahimIslamModule';
 import { ResolusiJihadUlamaModule } from './ResolusiJihadUlamaModule';
 import { KhatamQuranTrackerModule } from './KhatamQuranTrackerModule';
+import { GlobalIslamicityKaffahModule } from './GlobalIslamicityKaffahModule';
 import { NavTab } from '../types/islamicity';
 import { 
   BookOpen, 
@@ -16,6 +17,7 @@ import {
   Shield,
   TrendingUp,
   BookMarked,
+  Globe2,
 } from 'lucide-react';
 
 interface EducationArticlesSectionProps {
@@ -27,7 +29,7 @@ export const EducationArticlesSection: React.FC<EducationArticlesSectionProps> =
   onSelectTab,
   onOpenQrisWithAmount,
 }) => {
-  const [activeView, setActiveView] = useState<'khatam-quran' | 'resolusi-jihad' | 'mafahim' | 'pilar-kajian'>('khatam-quran');
+  const [activeView, setActiveView] = useState<'global-kaffah' | 'khatam-quran' | 'resolusi-jihad' | 'mafahim' | 'pilar-kajian'>('global-kaffah');
   const [articles] = useState<ArticleItem[]>(ISLAMICITY_ARTICLES);
   const [selectedArticle, setSelectedArticle] = useState<ArticleItem>(ISLAMICITY_ARTICLES[0]);
 
@@ -73,6 +75,18 @@ export const EducationArticlesSection: React.FC<EducationArticlesSectionProps> =
         </div>
 
         <div className="flex flex-wrap items-center gap-1 p-1 bg-slate-900 border border-slate-800 rounded-xl shrink-0">
+          <button
+            type="button"
+            onClick={() => setActiveView('global-kaffah')}
+            className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+              activeView === 'global-kaffah'
+                ? 'bg-emerald-600 text-slate-950'
+                : 'text-slate-300 hover:text-white'
+            }`}
+          >
+            <Globe2 className="w-3.5 h-3.5" />
+            <span>Global Kaffah (QS 2:208)</span>
+          </button>
           <button
             type="button"
             onClick={() => setActiveView('khatam-quran')}
@@ -124,7 +138,13 @@ export const EducationArticlesSection: React.FC<EducationArticlesSectionProps> =
         </div>
       </div>
 
-      {activeView === 'khatam-quran' ? (
+      {activeView === 'global-kaffah' ? (
+        <GlobalIslamicityKaffahModule
+          onSelectTab={onSelectTab}
+          onOpenQrisWithAmount={onOpenQrisWithAmount}
+          onOpenKhatamTracker={() => setActiveView('khatam-quran')}
+        />
+      ) : activeView === 'khatam-quran' ? (
         <KhatamQuranTrackerModule />
       ) : activeView === 'resolusi-jihad' ? (
         <ResolusiJihadUlamaModule

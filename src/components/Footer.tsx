@@ -104,6 +104,11 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab }) => {
                 </button>
               </li>
               <li>
+                <button onClick={() => onSelectTab('edukasi')} className="hover:text-emerald-400 transition-colors">
+                  Solusi Global Islamicity Kaffah (QS 2:208)
+                </button>
+              </li>
+              <li>
                 <button onClick={() => onSelectTab('komunitas')} className="hover:text-emerald-400 transition-colors">
                   Mutaba'ah Hafalan Al-Qur'an & Forum Umat
                 </button>

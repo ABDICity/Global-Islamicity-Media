@@ -17,6 +17,32 @@ export interface ArticleItem {
 
 export const ISLAMICITY_ARTICLES: ArticleItem[] = [
   {
+    id: 'solusi-cerdas-global-islamicity-kaffah-2-208',
+    title: 'Solusi Cerdas & Berdaya Terbaik Menuju Global Islamicity Kaffah (QS. Al-Baqarah [2]: 208)',
+    kicker: 'Visi Peradaban · Islam Kaffah',
+    author: 'Dewan Pakar, Ulama & Strategi Global Islamicity',
+    date: 'Desember 2026',
+    readTime: '6 menit baca',
+    excerpt: 'Menghadirkan solusi cerdas dan berdaya terbaik bagi peradaban global dengan memasuki Islam secara menyeluruh (kaffah) sesuai QS. Al-Baqarah [2]: 208—menyatukan aqidah, ekonomi bebas riba, media dakwah, masjid, dan jaringan simpul global.',
+    quranVerse: {
+      arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا ادْخُلُوا فِي السِّلْمِ كَافَّةً وَلَا تَتَّبِعُوا خُطُوَاتِ الشَّيْطَانِ ۚ إِنَّهُ لَكُمْ عَدُوٌّ مُّبِينٌ',
+      surah: 'QS. Al-Baqarah [2]: 208',
+      translation: 'Wahai orang-orang yang beriman! Masuklah ke dalam Islam secara keseluruhan (kaffah), dan janganlah kamu ikuti langkah-langkah setan. Sungguh, ia musuh yang nyata bagimu.'
+    },
+    content: [
+      'Perintah Allah SWT dalam QS. Al-Baqarah [2]: 208 agar orang-orang beriman masuk ke dalam Islam secara menyeluruh (kaffah) merupakan cetak biru paling cerdas untuk membangun peradaban yang berdaya. Krisis kemanusiaan, ketimpangan ekonomi ribawi, disinformasi digital, dan keterasingan batin lahir ketika manusia mengambil ajaran Islam secara parsial lalu mengikuti langkah-langkah setan (khutuwatisy-syaithan).',
+      'Solusi cerdas berdaya terbaik dari Global Islamicity berpijak pada lima dimensi terpadu: (1) Tauhid dan tazkiyah yang menjaga arah hidup keluarga; (2) Kemandirian ekonomi syariah melalui penghapusan riba serta pengelolaan ZISWAF produktif lewat rekening amanah seperti Bank Mega Syariah (1000002201) dan BSI (7 8888 1919 8); (3) Penguasaan literasi dan media penyiaran dakwah tanpa iklan merusak lewat 70+ jaringan ARTVISI.',
+      'Di tingkat wilayah (hyperlocal), dimensi keempat menghidupkan masjid sebagai pusat solusi warga—memadukan ibadah, layanan terapi kesehatan LimoCity, dan kelas pakar terukur melalui model UPIC agar operasional dakwah mandiri (BEP). Sedangkan di tingkat global, dimensi kelima mengonsolidasikan lebih dari 700 simpul ulama, santri, profesional, dan relawan lintas negeri.',
+      'Dengan memadukan ketundukan kaffah pada wahyu, transparansi manajemen modern, dan solidaritas berjamaah, Global Islamicity bergerak dari rumah tangga hingga jejaring lintas negara menuju masyarakat Baldatun Thoyyibatun wa Rabbun Ghofur.'
+    ],
+    keyTakeaways: [
+      'Islam Kaffah (QS. 2:208): Menolak sekularisme parsial dan langkah-langkah setan dalam seluruh aspek hidup.',
+      'Solusi Cerdas: Integrasi wahyu, literasi digital, manajemen ZISWAF transparan, dan model kemandirian UPIC.',
+      'Daya Terbaik: Transformasi mustahik menjadi muzakki serta penguatan masjid sebagai sentra solusi warga.',
+      'Jangkauan Global: Sinergi siaran ARTVISI 24 jam dan 700+ simpul ulama serta profesional lintas wilayah.'
+    ]
+  },
+  {
     id: 'resolusi-jihad-harta-jiwaraga-ulama',
     title: 'Resolusi Jihad di Jalan Allah dengan Harta & Jiwa Raga serta Peran Ulama Islamicity Saat Ini',
     kicker: 'Resolusi Jihad & Kepemimpinan Ulama',
